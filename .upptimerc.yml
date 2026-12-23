@@ -11,8 +11,12 @@ sites:
   - name: xiao-sp
     url: https://xiao-sp.com
   - name: a
+    headers:
+      - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     url: https://a.unreliable.cc.cd
   - name: b
+    headers:
+      - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     url: https://b.unreliable.cc.cd
   - name: admin
     url: https://hh.mininglink.cc
